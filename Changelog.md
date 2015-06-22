@@ -20,3 +20,5 @@ Changelog:
 
 1.9.5:
 * + Make it work with spigot/CB 1.8
+* + Added more translations
+* * Changed the way translation is handled. The files are now inside the jar file
