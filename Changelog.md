@@ -16,7 +16,7 @@ Changelog:
 * * Duplication bug for receivers that are attached to a wall
 * * Crash when converting from YAML to DB storage
 * * YAML now saves the delay for delayers and clocks
-* * Wipedata works now
+* * Fixed wipedata for YAML
 
 1.9.5:
 * + Make it work with spigot/CB 1.8
