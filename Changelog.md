@@ -1,9 +1,7 @@
 Changelog:
 
 \+ added
-
 \* improved/fixed
-
 \- removed
 
 2.0 (not released yet):
