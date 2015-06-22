@@ -1,7 +1,7 @@
 Changelog:
-+ added
-* improved/fixed
-- removed
+\+ added
+\* improved/fixed
+\- removed
 
 2.0 (not released yet):
 + Clocks (see [Signs](http://dev.bukkit.org/bukkit-plugins/wireless-redstone/pages/usage/the-different-kind-of-signs/)) 
