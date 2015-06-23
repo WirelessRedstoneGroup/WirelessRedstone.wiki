@@ -6,6 +6,7 @@ Changelog:
 
 \- removed
 
+
 2.0 (not released yet):
 * + Clocks (see [Signs](http://dev.bukkit.org/bukkit-plugins/wireless-redstone/pages/usage/the-different-kind-of-signs/)) 
 * + You can now change the storage type in-game with /wra convert \<type (db or yml)\>
