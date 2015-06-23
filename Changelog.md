@@ -15,6 +15,7 @@ Changelog:
 * + Backwards compatibility (atleast 1.7 - 1.8)
 * + Right click on a WR sign automatically add it to  the config (if it didn't exist)
 * + Teleport to a specific WR sign (/wri \<channel\> \<signType\>)
+* + The plugin will generate the channel name for you if you put '[auto]' instead of the channel name
 * * Duplication bug for receivers that are attached to a wall
 * * Crash when converting from YAML to DB storage
 * * YAML now saves the delay for delayers and clocks
